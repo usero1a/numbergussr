@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Modak&display=swap" rel="stylesheet">
+
+<!-- Latest compiled JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <title>Pen</title>
+  </head>
+  <body>
+<!-- GAME -->
+ <div align="right">
+        <button id="settings"> ⚙️ </button>
+    </div>
+
+    <div id="game-menu">
+    <div align='center'>
+      <h1 id="logo">NUMBERGUSSR</h1>
+      <h1 id="title"> Guess the number 0 - 100 </h1>
+      <p id="youhave"> </p>
+      <br>
+      <div align= class="input-group">
+          <input id="input" type='number' max='100' form='form-control' placeholder="Number" >
+         <button id="btn" type="button "class="btn btn-primary input-group-text">
+        Guess
+        </button>
+      </div>
+      <h1 id="answer"> </h1>
+    
+      <h1 id="nog"></h1>
+      
+      <p id='closest'></p>
+      <button id="restart" type="button" class="btn btn-danger" hidden>Restart game</button>
+
+
+    </div>
+</div>
+ <!-- SETTINGS -->
+  <div id="settings-menu" align="center" hidden>
+     <h1 id="tex">How many guesses would you like to have? </h1>
+     <input id="new-i" placeholder="12" type="number">
+     <h1 id="texx">...and what number will it randomise too?  (e.g. 1 - 200) </h1>
+     <input id="new-num" placeholder=""  type="number">
+     <br>
+     <br>
+     <button id="change-i" type="button" class="btn btn-primary"> Change </button>
+  </div>
+    <script src="./script.js" defer></script>
+  </body>
+</html>

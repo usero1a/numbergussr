@@ -1,0 +1,36 @@
+body {
+  background-color: white;
+}
+
+#logo {
+  font-size: 70px;
+  font-family: Modak;
+  margin-top: 90px
+  
+}
+
+#title {
+  font-family: Outfit;
+}
+
+#btn {
+  font-family: Outfit;
+}
+
+#nog {
+  font-family: Outfit;
+}
+
+#closest {
+  font-family: Outfit;
+}
+
+#tex {
+    margin-top: 90px;
+    font-family: Outfit;
+
+}
+
+#texx {
+    font-family: Outfit;
+}
